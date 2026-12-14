@@ -60,10 +60,20 @@ With Microsoft Edge installed and the development server on port 5173, run `npm 
 
 ## Deploy to Vercel
 
-1. Push the source and lockfile to a Git repository and import it in Vercel.
-2. Choose the Vite preset, set the project root to this directory, select Node 22 and use `npm ci` for installation.
-3. Use `npm run build` and output directory `dist`. Deploy and open the production URL.
-4. Verify a report survives reload on the deployed origin. Hash routes need no server rewrites. No keys or environment variables are required.
+Open [Vercel Import](https://vercel.com/new), select [daljitkaur0129/Findora](https://github.com/daljitkaur0129/Findora), and confirm these settings.
+
+| Setting | Value |
+| --- | --- |
+| Framework preset | Vite |
+| Production branch | `main` |
+| Root directory | `./` |
+| Node.js version | 22.x |
+| Install command | `npm ci` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Environment variables | None required |
+
+Click **Deploy** and open the production URL. Create a sample report and reload the page to verify local storage. Findora uses hash-based routing, so no SPA rewrites are needed.
 
 ## Future improvements
 
