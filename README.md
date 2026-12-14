@@ -1,5 +1,7 @@
 # Findora
 
+**[Live demo](https://findora-pi-seven.vercel.app/)**
+
 **Developer — Daljit Kaur**
 
 ## Overview
